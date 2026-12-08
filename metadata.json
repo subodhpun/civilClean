@@ -1,0 +1,8 @@
+{
+  "name": "CivicRedact",
+  "description": "Offline government document sanitization, permanent redaction, privacy verification, and AI-assisted reconstruction workstation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

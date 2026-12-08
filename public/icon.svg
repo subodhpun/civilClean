@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect x="6" y="6" width="500" height="500" rx="94" fill="#091E3A" stroke="#D4A64A" stroke-width="10"/>
+  <!-- Symmetrical Golden Laurel/Wheat Wreath -->
+  <path d="M242 440 C138 394, 96 294, 126 178 C142 126, 174 96, 208 82" fill="none" stroke="#D4A64A" stroke-width="14" stroke-linecap="round"/>
+  <path d="M270 440 C374 394, 416 294, 386 178 C370 126, 338 96, 304 82" fill="none" stroke="#D4A64A" stroke-width="14" stroke-linecap="round"/>
+  <path d="M120 282 L94 260 L122 252 M124 232 L98 206 L128 202 M138 184 L116 154 L148 156 M164 140 L148 110 L178 118" fill="none" stroke="#D4A64A" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M392 282 L418 260 L390 252 M388 232 L414 206 L384 202 M374 184 L396 154 L364 156 M348 140 L364 110 L334 118" fill="none" stroke="#D4A64A" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Top Crimson Rhododendron Crest -->
+  <circle cx="256" cy="82" r="18" fill="#9B1C24"/>
+  <circle cx="256" cy="82" r="5" fill="#D4A64A"/>
+  <!-- Stylized Himalayan Peaks -->
+  <path d="M150 220 L204 166 L224 184 L256 130 L292 184 L312 164 L362 220 L312 188 L284 210 L256 164 L228 210 L198 188 Z" fill="#FFFFFF"/>
+  <!-- Crimson & Gold Sovereign Shield -->
+  <path d="M256 206 L334 236 V310 C334 364 298 402 256 418 C214 402 178 364 178 310 V236 Z" fill="#9B1C24" stroke="#D4A64A" stroke-width="9" stroke-linejoin="round"/>
+  <!-- Sanitized Document with Redaction Bars -->
+  <path d="M220 252 H274 L294 272 V354 C294 360 290 364 284 364 H220 C214 364 210 360 210 354 V262 C210 256 214 252 220 252 Z" fill="#FFFFFF"/>
+  <path d="M274 252 V272 H294 Z" fill="#CBD5E1"/>
+  <rect x="224" y="280" width="38" height="9" rx="2" fill="#091E3A"/>
+  <rect x="224" y="298" width="54" height="9" rx="2" fill="#091E3A"/>
+  <rect x="224" y="316" width="54" height="9" rx="2" fill="#091E3A"/>
+  <rect x="224" y="334" width="42" height="9" rx="2" fill="#091E3A"/>
+</svg>
